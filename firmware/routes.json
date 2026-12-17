@@ -1,0 +1,4 @@
+{
+  "routes": { "KYIV": 1, "LVIV": 2, "ODESA": 3 },
+  "manual_check": 0
+}

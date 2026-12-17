@@ -1,4 +1,9 @@
 {
-  "routes": { "KYIV": 1, "LVIV": 2, "ODESA": 3 },
-  "manual_check": 0
+  "default_slot": 0,
+  "manual_check": 0,
+  "routes": {
+    "KYIV": 1,
+    "LVIV": 2,
+    "ODESA": 3
+  }
 }
